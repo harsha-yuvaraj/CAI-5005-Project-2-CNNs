@@ -1,0 +1,10 @@
+tensorflow
+tf-keras
+matplotlib
+seaborn
+numpy
+scikit-learn
+datasets
+transformers[torch]
+evaluate
+torchvision

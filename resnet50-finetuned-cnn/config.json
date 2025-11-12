@@ -1,0 +1,64 @@
+{
+  "architectures": [
+    "ResNetForImageClassification"
+  ],
+  "depths": [
+    3,
+    4,
+    6,
+    3
+  ],
+  "downsample_in_bottleneck": false,
+  "downsample_in_first_stage": false,
+  "dtype": "float32",
+  "embedding_size": 64,
+  "hidden_act": "relu",
+  "hidden_sizes": [
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "id2label": {
+    "0": "Bowl",
+    "1": "Coffee cup",
+    "2": "Fork",
+    "3": "Kettle",
+    "4": "Knife",
+    "5": "Plate",
+    "6": "Spoon",
+    "7": "Teapot",
+    "8": "Whisk",
+    "9": "Wine glass"
+  },
+  "label2id": {
+    "Bowl": 0,
+    "Coffee cup": 1,
+    "Fork": 2,
+    "Kettle": 3,
+    "Knife": 4,
+    "Plate": 5,
+    "Spoon": 6,
+    "Teapot": 7,
+    "Whisk": 8,
+    "Wine glass": 9
+  },
+  "layer_type": "bottleneck",
+  "model_type": "resnet",
+  "num_channels": 3,
+  "out_features": [
+    "stage4"
+  ],
+  "out_indices": [
+    4
+  ],
+  "problem_type": "single_label_classification",
+  "stage_names": [
+    "stem",
+    "stage1",
+    "stage2",
+    "stage3",
+    "stage4"
+  ],
+  "transformers_version": "4.57.1"
+}
